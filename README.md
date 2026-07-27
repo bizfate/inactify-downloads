@@ -2,7 +2,7 @@
 
 This repository contains installers for the separate **Inactify Test Bot**. These builds do not connect to the real shift bot.
 
-Open the [latest test release](https://github.com/bizfate/inactify-downloads/releases/latest) and download the installer for your computer.
+Open [Inactify Test Build 2](https://github.com/bizfate/inactify-downloads/releases/tag/v1.0.0-test.2) and download the installer for your computer.
 
 ## Windows
 
